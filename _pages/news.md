@@ -11,6 +11,7 @@ redirect_from:
 
 ## 2026
 
+* **December, 11, 2026:** [DSECOP Webinar: Stan: an LLM toolchain for teaching thermodynamics](https://aapt.tradewing.com/events/PgoGTzyRw6uf2XJ2B)
 * **November 19, 2026:** AI-Dynamic Systems Seminar: Predictable Nonlinear Dynamics can be Efficiently Parallelized in Time
 * **Novermber 17, 2026:** [ASA SLDS Nov Webinar: Better than i.i.d. sampling](https://www.eventbrite.com/e/asa-slds-nov-webinar-lester-mackey-microsoft-tickets-1994723984133?keep_tld=true)
 * **November 12-13, 2026:** AI4OPT Phase II Kickoff and Retreat 2026
